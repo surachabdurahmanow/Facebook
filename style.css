@@ -1,0 +1,128 @@
+* {
+    margin: 0px;
+    padding: 0px;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: sans-serif;
+}
+
+.img_link {
+    display: block;
+    text-align: center;
+    margin: 30px 0px;
+}
+
+img {
+    height: 50px;
+    
+}
+
+form {
+    box-shadow: 5px 5px 5px 5px grey;
+    padding: 20px;
+    margin-bottom: 20px;
+    width: 450px;
+    border-radius: 5px;
+    margin-left: 380px;
+    
+}
+
+form h2, p {
+    text-align: center;
+    margin-bottom: 5px;
+}
+
+form h2 {
+    font-size: 26px;
+    color: black;
+}
+
+form p {
+    color: grey;
+    margin-bottom: 10px;
+}
+
+.yonmayon{
+    margin-top: 15px;
+    padding: 10px 10px;
+    font-size: 16px;
+    width: 200px;
+    border-radius: 5px;
+}
+
+.alohidaLabel {
+    display: block;
+    margin: 10px 0px;
+    color: grey;
+}
+
+span {
+    display: inline-block;
+    background-color: grey;
+    color: white;
+    border-radius: 50%;
+    width: 15px;
+    height: 15px;
+    padding-left: 3px;
+    cursor: pointer;
+}
+
+select {
+    padding: 8px;
+    width: 130px;
+    margin-right: 3px;
+    border-radius: 5px;
+    font-size: 16px;
+}
+
+.inputUzun {
+    width: 100%;
+    padding: 10px;
+    margin: 5px 0px;
+    border-radius: 5px;
+    font-size: 16px;
+}
+
+.jins {
+    display: inline-block;
+    border: 1px solid gray;
+    padding: 10px;
+    margin-bottom: 10px;
+    border-radius: 5px;
+    
+}
+
+.jins label {
+    margin-right: 125px;
+}
+
+.kattaMatn{
+    text-align: left;
+    font-size: 12px;
+}
+
+button {
+    color: white;
+    background-color: green;
+    display: block;
+    margin-left: 100px;
+    padding:7px 40px;
+    border-radius: 5px;
+    font-size: 20px;
+    border: none;
+    margin-bottom: 10px;
+
+}
+
+.link{
+    text-decoration: none;
+    color: blue;
+    display: block;
+    text-align: center;
+}
+
+.yonmayon, .inputUzun {
+    border: 1px solid gray;
+}
